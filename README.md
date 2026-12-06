@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22910967.svg)](https://doi.org/10.5281/zenodo.22910967)
 
-Version 1.1.1
+Version 1.1.2
 
 Translation and annotation data  
 by Hilofumi Yamamoto, Ph.D.  
